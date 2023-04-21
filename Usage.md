@@ -1,10 +1,10 @@
-### Fine-tuning
+# Fine-tuning
 
 ```bash
 python src/finetune.py
 ```
 
-#### Arguments
+## Arguments
 
 - **model_name_or_path** (str, *optional*): Path to pretrained model or model identifier from [huggingface.co/models](https://huggingface.co/models). Default: `CHATGLM_REPO_NAME`
 - **config_name** (str, *optional*): Pretrained config name or path if not the same as model_name. Default: `None`
@@ -15,8 +15,10 @@ python src/finetune.py
 - **use_auth_token** (str, *optional*): Will use the token generated when running `huggingface-cli login`. Default: `False`
 - **resize_position_embeddings** (bool, *optional*): Whether to resize the position embeddings if `max_source_length` exceeds or not. Default: `False`
 - **quantization_bit** (int, *optional*): The number of bits to quantize the model. Default: `None`
--
 - **checkpoint_dir** (str, *optional*): Path to the directory containing the model checkpoints as well as the configurations. Default: `None`
+- **dataset** (str, *optional*): The name of provided dataset(s) to use. Use comma to separate multiple datasets. Default: `alpaca_zh`
+- **dataset_dir** (str, *optional*): The name of the folder containing datasets. Default: `data`
+- **split** (str, *optional*): Which split of the dataset to use for training and evaluation.
 
 
 
