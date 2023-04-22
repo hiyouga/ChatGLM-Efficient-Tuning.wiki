@@ -50,6 +50,7 @@ python src/finetune.py
 - **plot_loss** (bool, *optional*): Whether to plot the training loss after fine-tuning or not. Default: `False`
 
 ### class utils.common.Seq2SeqTrainingArguments [\<source\>](https://github.com/huggingface/transformers/blob/v4.28.1/src/transformers/training_args_seq2seq.py#L30)
+We only list some important arguments, for a full list, please refer to [HuggingFace Docs](https://huggingface.co/docs/transformers/main_classes/trainer#transformers.Seq2SeqTrainingArguments).
 
 - **output_dir** (str): The output directory where the model predictions and checkpoints will be written.
 - **overwrite_output_dir** (bool, *optional*): If True, overwrite the content of the output directory. Use this to continue training if output_dir points to a checkpoint directory. Default: `False`
