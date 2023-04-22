@@ -1,5 +1,7 @@
 Welcome to the ChatGLM-Efficient-Tuning wiki!
 
+欢迎来到 ChatGLM-Efficient-Tuning 的维基！
+
 # Table of Contents / 目录
 
 - ### [Usage](Usage)
