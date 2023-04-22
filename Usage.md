@@ -70,3 +70,14 @@ We only list some important arguments, for a full list, please refer to [Hugging
 - **gradient_checkpointing** (bool, *optional*): If True, use gradient checkpointing to save memory at the expense of slower backward pass. Default: `False`
 - **predict_with_generate** (bool, *optional*): Whether to use generate to calculate generative metrics (ROUGE, BLEU). Default: `False`
 
+# Inference
+
+## Command
+
+```bash
+python src/infer.py
+```
+
+## Arguments
+
+- **checkpoint_dir** (str, *optional*): Path to the directory containing the model checkpoints as well as the configurations. Default: `None`
