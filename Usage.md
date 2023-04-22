@@ -36,7 +36,7 @@ python src/finetune.py
 - **ignore_pad_token_for_loss** (bool, *optional*): Whether to ignore the tokens corresponding to padded labels in the loss computation or not. Default: `True`
 - **source_prefix** (str, *optional*): A prefix to add before every source text (useful for T5 models). Default: `None`
 
-### class utils.config.FinetuningArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/src/utils/config.py#L165)
+### class utils.config.FinetuningArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/src/utils/config.py#L161)
 
 - **finetuning_type** (str, *optional*): Which fine-tuning method to use for training. Default: `lora`
 - **num_layer_trainable** (int, *optional*): Number of trainable layers for Freeze fine-tuning. Default: `3`
@@ -67,7 +67,6 @@ We only list some important arguments, for a full list, please refer to [Hugging
 - **save_steps** (int, *optional*): Number of updates steps before two checkpoint saves. Default: `500`
 - **no_cuda** (bool, *optional*): Whether to not use CUDA even when it is available or not. Default: `False`
 - **fp16** (bool, *optional*): Whether to use fp16 16-bit (mixed) precision training instead of 32-bit training. Default: `False`
-- **gradient_checkpointing** (bool, *optional*): If True, use gradient checkpointing to save memory at the expense of slower backward pass. Default: `False`
 - **predict_with_generate** (bool, *optional*): Whether to use generate to calculate generative metrics (ROUGE, BLEU). Default: `False`
 
 # Inference
