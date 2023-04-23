@@ -38,6 +38,7 @@ python src/finetune.py
 
 - **finetuning_type** (str, *optional*): Which fine-tuning method to use for training. Default: `lora`
 - **num_layer_trainable** (int, *optional*): Number of trainable layers for Freeze fine-tuning. Default: `3`
+- **name_module_trainable** (int, *optional*): Name of trainable modules for Freeze fine-tuning. Default: `mlp`
 - **pre_seq_len** (int, *optional*): Number of prefix tokens to use for P-tuning v2. Default: `16`
 - **prefix_projection** (bool, *optional*): Whether to add a project layer for the prefix in P-tuning v2 or not. Default: `False`
 - **lora_rank** (int, *optional*): The intrinsic dimension for LoRA fine-tuning. Default: `8`
