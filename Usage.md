@@ -55,6 +55,7 @@ We only list some important arguments, for a full list, please refer to [Hugging
 - **overwrite_output_dir** (bool, *optional*): If True, overwrite the content of the output directory. Use this to continue training if output_dir points to a checkpoint directory. Default: `False`
 - **do_train** (bool, *optional*): Whether to run training or not. Default: `False`
 - **do_eval** (bool, *optional*): Whether to run evaluation or not. Default: `False`
+- **do_predict** (bool, *optional*): Whether to run prediction or not. Default: `False`
 - **per_device_train_batch_size** (int, *optional*): The batch size per GPU/TPU core/CPU for training. Default: `8`
 - **per_device_eval_batch_size** (int, *optional*): The batch size per GPU/TPU core/CPU for evaluation. Default: `8`
 - **gradient_accumulation_steps** (int, *optional*): Number of updates steps to accumulate the gradients for, before performing a backward/update pass. Default: `1`
