@@ -55,9 +55,9 @@ We only list some important arguments, for a full list, please refer to [Hugging
 - **overwrite_output_dir** (bool, *optional*): If True, overwrite the content of the output directory. Use this to continue training if output_dir points to a checkpoint directory. Default: `False`
 - **do_train** (bool, *optional*): Whether to run training or not. Default: `False`
 - **do_eval** (bool, *optional*): Whether to run evaluation or not. Default: `False`
-- **do_predict** (bool, *optional*): Whether to run prediction or not. Default: `False`
+- **do_predict** (bool, *optional*): Whether to run predictions or not. Default: `False`
 - **per_device_train_batch_size** (int, *optional*): The batch size per GPU/TPU core/CPU for training. Default: `8`
-- **per_device_eval_batch_size** (int, *optional*): The batch size per GPU/TPU core/CPU for evaluation. Default: `8`
+- **per_device_eval_batch_size** (int, *optional*): The batch size per GPU/TPU core/CPU for evaluation or prediction. Default: `8`
 - **gradient_accumulation_steps** (int, *optional*): Number of updates steps to accumulate the gradients for, before performing a backward/update pass. Default: `1`
 - **learning_rate** (float, *optional*): The initial learning rate for [AdamW](https://huggingface.co/docs/transformers/v4.28.1/en/main_classes/optimizer_schedules#transformers.AdamW) optimizer. Default: `5e-5`
 - **weight_decay** (float, *optional*): The weight decay to apply (if not zero) to all layers except all bias and LayerNorm weights in [AdamW](https://huggingface.co/docs/transformers/v4.28.1/en/main_classes/optimizer_schedules#transformers.AdamW) optimizer. Default: `0.0`
