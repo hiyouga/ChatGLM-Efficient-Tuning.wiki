@@ -12,6 +12,8 @@ Welcome to the ChatGLM-Efficient-Tuning wiki!
   - [微调训练](使用方法#微调训练)
   - [效果测试](使用方法#效果测试)
 
+c
+
 ## Examples / 案例
 
 - [修改 ChatGLM 自我认知](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/examples/alter_self_cognition.md)
