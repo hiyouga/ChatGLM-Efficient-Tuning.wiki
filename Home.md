@@ -12,7 +12,7 @@ Welcome to the ChatGLM-Efficient-Tuning wiki!
   - [微调训练](使用方法#微调训练)
   - [效果测试](使用方法#效果测试)
 
-c
+- ### [常见报错信息汇总](常见报错信息汇总)
 
 ## Examples / 案例
 
