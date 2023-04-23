@@ -17,7 +17,6 @@ python src/finetune.py
 - **use_fast_tokenizer** (bool, *optional*): Whether to use one of the fast tokenizer (backed by the tokenizers library) or not. Default: `True`
 - **model_revision** (str, *optional*): The specific model version to use (can be a branch name, tag name or commit id). Default: `CHATGLM_LASTEST_HASH`
 - **use_auth_token** (str, *optional*): Will use the token generated when running `huggingface-cli login`. Default: `False`
-- **resize_position_embeddings** (bool, *optional*): Whether to resize the position embeddings if `max_source_length` exceeds or not. Default: `False`
 - **quantization_bit** (int, *optional*): The number of bits to quantize the model. Default: `None`
 - **checkpoint_dir** (str, *optional*): Path to the directory containing the model checkpoints as well as the configurations. Default: `None`
 
@@ -30,8 +29,7 @@ python src/finetune.py
 - **preprocessing_num_workers** (int, *optional*): The number of processes to use for the preprocessing. Default: `None`
 - **max_source_length** (int, *optional*): The maximum total input sequence length after tokenization. Default: `512`
 - **max_target_length** (int, *optional*): The maximum total output sequence length after tokenization. Default: `512`
-- **max_train_samples** (int, *optional*): For debugging purposes, truncate the number of training examples for each dataset. Default: `None`
-- **max_eval_samples** (int, *optional*): For debugging purposes, truncate the number of evaluation examples for each dataset. Default: `None`
+- **max_samples** (int, *optional*): For debugging purposes, truncate the number of examples for each dataset. Default: `None`
 - **num_beams** (int, *optional*): Number of beams to use for evaluation. This argument will be passed to ``model.generate``. Default: `None`
 - **ignore_pad_token_for_loss** (bool, *optional*): Whether to ignore the tokens corresponding to padded labels in the loss computation or not. Default: `True`
 - **source_prefix** (str, *optional*): A prefix to add before every source text (useful for T5 models). Default: `None`
