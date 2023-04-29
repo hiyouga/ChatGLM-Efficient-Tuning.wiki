@@ -1,4 +1,4 @@
-# Fine-tuning
+# Training
 
 ## Command
 
@@ -19,6 +19,7 @@ python src/finetune.py
 - **use_auth_token** (str, *optional*): Will use the token generated when running `huggingface-cli login`. Default: `False`
 - **quantization_bit** (int, *optional*): The number of bits to quantize the model. Default: `None`
 - **checkpoint_dir** (str, *optional*): Path to the directory containing the model checkpoints as well as the configurations. Default: `None`
+- **reward_model** (str, *optional*): Path to the directory containing the checkpoints of the reward model. Default: `None`
 
 ### class utils.config.DataTrainingArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/src/utils/config.py#L78)
 
