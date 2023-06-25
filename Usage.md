@@ -11,6 +11,7 @@ python src/finetune.py
 ### class utils.config.ModelArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/src/utils/config.py#L27)
 
 - **model_name_or_path** (str, *optional*): Path to pretrained model or model identifier from [huggingface.co/models](https://huggingface.co/models). Default: `CHATGLM_REPO_NAME`
+- **use_v2** (bool, *optional*): Whether to use ChatGLM2 or not. Default: `False`
 - **config_name** (str, *optional*): Pretrained config name or path if not the same as model_name. Default: `None`
 - **tokenizer_name** (str, *optional*): Pretrained tokenizer name or path if not the same as model_name. Default: `None`
 - **cache_dir** (str, *optional*): Where to store the pretrained models downloaded from [huggingface.co](https://huggingface.co). Default: `None`
@@ -18,8 +19,12 @@ python src/finetune.py
 - **model_revision** (str, *optional*): The specific model version to use (can be a branch name, tag name or commit id). Default: `CHATGLM_LASTEST_HASH`
 - **use_auth_token** (str, *optional*): Will use the token generated when running `huggingface-cli login`. Default: `False`
 - **quantization_bit** (int, *optional*): The number of bits to quantize the model. Default: `None`
+- **quantization_type** (str, *optional*): Quantization data type to use in int4 training. Default: `nf4`
+- **double_quantization** (bool, *optional*): Whether to use double quantization in int4 training or not. Default: `True`
 - **checkpoint_dir** (str, *optional*): Path to the directory containing the model checkpoints as well as the configurations. Default: `None`
 - **reward_model** (str, *optional*): Path to the directory containing the checkpoints of the reward model. Default: `None`
+- **resume_lora_training** (bool, *optional*): Whether to resume training from the last LoRA weights or create new weights after merging them. Default: `True`
+- **plot_loss** (bool, *optional*): Whether to plot the training loss after fine-tuning or not. Default: `False`
 
 ### class utils.config.DataTrainingArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/src/utils/config.py#L78)
 
@@ -31,9 +36,10 @@ python src/finetune.py
 - **max_source_length** (int, *optional*): The maximum total input sequence length after tokenization. Default: `512`
 - **max_target_length** (int, *optional*): The maximum total output sequence length after tokenization. Default: `512`
 - **max_samples** (int, *optional*): For debugging purposes, truncate the number of examples for each dataset. Default: `None`
-- **num_beams** (int, *optional*): Number of beams to use for evaluation. This argument will be passed to ``model.generate``. Default: `None`
+- **eval_num_beams** (int, *optional*): Number of beams to use for evaluation. This argument will be passed to ``model.generate``. Default: `None`
 - **ignore_pad_token_for_loss** (bool, *optional*): Whether to ignore the tokens corresponding to padded labels in the loss computation or not. Default: `True`
 - **source_prefix** (str, *optional*): A prefix to add before every source text (useful for T5 models). Default: `None`
+- **dev_ratio** (float, *optional*): Proportion of the dataset to include in the development set, should be between 0.0 and 1.0. Default: `0`
 
 ### class utils.config.FinetuningArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/src/utils/config.py#L161)
 
@@ -46,8 +52,6 @@ python src/finetune.py
 - **lora_alpha** (float, *optional*): The scale factor for LoRA fine-tuning. (similar with the learning rate) Default: `32.0`
 - **lora_dropout** (float, *optional*): Dropout rate for the LoRA fine-tuning. Default: `0.1`
 - **lora_target** (str, *optional*): The name(s) of target modules to apply LoRA. Use comma to separate multiple modules. Default: `query_key_value`
-- **resume_lora_training** (bool, *optional*): Whether to resume training from the last LoRA weights or create new weights after merging them. Default: `True`
-- **plot_loss** (bool, *optional*): Whether to plot the training loss after fine-tuning or not. Default: `False`
 
 ### class utils.common.Seq2SeqTrainingArguments [\<source\>](https://github.com/huggingface/transformers/blob/v4.28.1/src/transformers/training_args_seq2seq.py#L30)
 
