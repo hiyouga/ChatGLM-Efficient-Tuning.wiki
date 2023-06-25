@@ -1,11 +1,3 @@
-# Training
-
-## Command
-
-```bash
-python src/finetune.py
-```
-
 ## Arguments
 
 ### class utils.config.ModelArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/v1.1.0/src/utils/config.py#L34)
@@ -74,15 +66,3 @@ We only list some important arguments, for a full list, please refer to [Hugging
 - **no_cuda** (bool, *optional*): Whether to not use CUDA even when it is available or not. Default: `False`
 - **fp16** (bool, *optional*): Whether to use fp16 16-bit (mixed) precision training instead of 32-bit training. Default: `False`
 - **predict_with_generate** (bool, *optional*): Whether to use generate to calculate generative metrics (ROUGE, BLEU). Default: `False`
-
-# Inference
-
-## Command
-
-```bash
-python src/infer.py
-```
-
-## Arguments
-
-- **checkpoint_dir** (str, *optional*): Path to the directory containing the model checkpoints as well as the configurations. Default: `None`
