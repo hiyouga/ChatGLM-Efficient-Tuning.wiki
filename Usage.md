@@ -8,7 +8,7 @@
 - **tokenizer_name** (str, *optional*): Pretrained tokenizer name or path if not the same as model_name. Default: `None`
 - **cache_dir** (str, *optional*): Where to store the pretrained models downloaded from [huggingface.co](https://huggingface.co). Default: `None`
 - **use_fast_tokenizer** (bool, *optional*): Whether to use one of the fast tokenizer (backed by the tokenizers library) or not. Default: `True`
-- **model_revision** (str, *optional*): The specific model version to use (can be a branch name, tag name or commit id). Default: `CHATGLM_LASTEST_HASH`
+- **model_revision** (str, *optional*): The specific model version to use (can be a branch name, tag name or commit id). Default: `main`
 - **use_auth_token** (str, *optional*): Will use the token generated when running `huggingface-cli login`. Default: `False`
 - **quantization_bit** (int, *optional*): The number of bits to quantize the model. Default: `None`
 - **quantization_type** (str, *optional*): Quantization data type to use in int4 training. Default: `nf4`
