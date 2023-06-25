@@ -8,7 +8,7 @@ python src/finetune.py
 
 ## Arguments
 
-### class utils.config.ModelArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/src/utils/config.py#L27)
+### class utils.config.ModelArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/v1.1.0/src/utils/config.py#L34)
 
 - **model_name_or_path** (str, *optional*): Path to pretrained model or model identifier from [huggingface.co/models](https://huggingface.co/models). Default: `CHATGLM_REPO_NAME`
 - **use_v2** (bool, *optional*): Whether to use ChatGLM2 or not. Default: `False`
@@ -26,7 +26,7 @@ python src/finetune.py
 - **resume_lora_training** (bool, *optional*): Whether to resume training from the last LoRA weights or create new weights after merging them. Default: `True`
 - **plot_loss** (bool, *optional*): Whether to plot the training loss after fine-tuning or not. Default: `False`
 
-### class utils.config.DataTrainingArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/src/utils/config.py#L78)
+### class utils.config.DataTrainingArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/v1.1.0/src/utils/config.py#L108)
 
 - **dataset** (str, *optional*): The name of provided dataset(s) to use. Use comma to separate multiple datasets. Default: `alpaca_zh`
 - **dataset_dir** (str, *optional*): The name of the folder containing datasets. Default: `data`
@@ -41,7 +41,7 @@ python src/finetune.py
 - **source_prefix** (str, *optional*): A prefix to add before every source text (useful for T5 models). Default: `None`
 - **dev_ratio** (float, *optional*): Proportion of the dataset to include in the development set, should be between 0.0 and 1.0. Default: `0`
 
-### class utils.config.FinetuningArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/main/src/utils/config.py#L161)
+### class utils.config.FinetuningArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/v1.1.0/src/utils/config.py#L192)
 
 - **finetuning_type** (str, *optional*): Which fine-tuning method to use for training. Default: `lora`
 - **num_layer_trainable** (int, *optional*): Number of trainable layers for Freeze fine-tuning. Default: `3`
