@@ -1,9 +1,8 @@
 ## Arguments
 
-### class utils.config.ModelArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/v1.1.0/src/utils/config.py#L34)
+### class glmtuner.hparams.ModelArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/0.1.0/src/glmtuner/hparams/model_args.py)
 
-- **model_name_or_path** (str, *optional*): Path to pretrained model or model identifier from [huggingface.co/models](https://huggingface.co/models). Default: `CHATGLM_REPO_NAME`
-- **use_v2** (bool, *optional*): Whether to use ChatGLM2 or not. Default: `False`
+- **model_name_or_path** (str, *optional*): Path to pretrained model or model identifier from [huggingface.co/models](https://huggingface.co/models). Default: `THUDM/chatglm-6b`
 - **config_name** (str, *optional*): Pretrained config name or path if not the same as model_name. Default: `None`
 - **tokenizer_name** (str, *optional*): Pretrained tokenizer name or path if not the same as model_name. Default: `None`
 - **cache_dir** (str, *optional*): Where to store the pretrained models downloaded from [huggingface.co](https://huggingface.co). Default: `None`
@@ -18,9 +17,9 @@
 - **resume_lora_training** (bool, *optional*): Whether to resume training from the last LoRA weights or create new weights after merging them. Default: `True`
 - **plot_loss** (bool, *optional*): Whether to plot the training loss after fine-tuning or not. Default: `False`
 
-### class utils.config.DataTrainingArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/v1.1.0/src/utils/config.py#L108)
+### class glmtuner.hparams.DataArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/0.1.0/src/glmtuner/hparams/data_args.py)
 
-- **dataset** (str, *optional*): The name of provided dataset(s) to use. Use comma to separate multiple datasets. Default: `alpaca_zh`
+- **dataset** (str, *optional*): The name of provided dataset(s) to use. Use commas to separate multiple datasets. Default: `alpaca_zh`
 - **dataset_dir** (str, *optional*): The name of the folder containing datasets. Default: `data`
 - **split** (str, *optional*): Which dataset split to use for training and evaluation. Default: `train`
 - **overwrite_cache** (bool, *optional*): Overwrite the cached training and evaluation sets. Default: `False`
@@ -33,19 +32,19 @@
 - **source_prefix** (str, *optional*): A prefix to add before every source text (useful for T5 models). Default: `None`
 - **dev_ratio** (float, *optional*): Proportion of the dataset to include in the development set, should be between 0.0 and 1.0. Default: `0`
 
-### class utils.config.FinetuningArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/v1.1.0/src/utils/config.py#L192)
+### class glmtuner.hparams.FinetuningArguments [\<source\>](https://github.com/hiyouga/ChatGLM-Efficient-Tuning/blob/0.1.0/src/glmtuner/hparams/finetuning_args.py)
 
 - **finetuning_type** (str, *optional*): Which fine-tuning method to use for training. Default: `lora`
 - **num_layer_trainable** (int, *optional*): Number of trainable layers for Freeze fine-tuning. Default: `3`
 - **name_module_trainable** (int, *optional*): Name of trainable modules for Freeze fine-tuning. Default: `mlp`
-- **pre_seq_len** (int, *optional*): Number of prefix tokens to use for P-tuning v2. Default: `16`
+- **pre_seq_len** (int, *optional*): Number of prefix tokens to use for P-tuning v2. Default: `64`
 - **prefix_projection** (bool, *optional*): Whether to add a project layer for the prefix in P-tuning v2 or not. Default: `False`
 - **lora_rank** (int, *optional*): The intrinsic dimension for LoRA fine-tuning. Default: `8`
 - **lora_alpha** (float, *optional*): The scale factor for LoRA fine-tuning. (similar with the learning rate) Default: `32.0`
 - **lora_dropout** (float, *optional*): Dropout rate for the LoRA fine-tuning. Default: `0.1`
-- **lora_target** (str, *optional*): The name(s) of target modules to apply LoRA. Use comma to separate multiple modules. Default: `query_key_value`
+- **lora_target** (str, *optional*): The name(s) of target modules to apply LoRA. Use commas to separate multiple modules. Default: `query_key_value`
 
-### class utils.common.Seq2SeqTrainingArguments [\<source\>](https://github.com/huggingface/transformers/blob/v4.28.1/src/transformers/training_args_seq2seq.py#L30)
+### class transformers.Seq2SeqTrainingArguments [\<source\>](https://github.com/huggingface/transformers/blob/v4.28.1/src/transformers/training_args_seq2seq.py#L30)
 
 We only list some important arguments, for a full list, please refer to [HuggingFace Docs](https://huggingface.co/docs/transformers/main_classes/trainer#transformers.Seq2SeqTrainingArguments).
 
