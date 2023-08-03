@@ -7,6 +7,7 @@ Welcome to the ChatGLM-Efficient-Tuning wiki!
 - ### [Usage](Usage)
 - ### [使用方法](使用方法)
 - ### [常见报错信息汇总](常见报错信息汇总)
+- ### [数据集和LLM背景知识相关汇总](数据集和LLM背景知识相关汇总)
 
 ## Examples / 案例
 
